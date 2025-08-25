@@ -7,7 +7,10 @@ h2 {
   font-size: 28px;
   font-weight: bold;
 }
-
+h3 {
+  font-size: 24px;
+  font-weight: bold;
+}
 p {
   display: block;
   margin-block-start: 1em;
@@ -47,19 +50,31 @@ body {
 .nav-item:visited {
   color: black;
 }
-
+.project-img {
+  width: 100%;
+  height: auto;
+}
+.img-holder {
+  width: 600px;
+  overflow: hidden;
+}
+.project {
+  display: flex;
+}
+.project-aside {
+  margin-left: 20px;
+}
 .logo:active,
 .logo:visited {
   color: maroon;
 }
-.intro-container {
-  padding: 20px 0;
+.intro {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
-.about-container {
+.container {
   padding: 20px 0;
 }
 
