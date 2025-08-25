@@ -1,10 +1,29 @@
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+p {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
+}
+
 body {
   width: 900px;
   margin: 0 auto;
 }
 
 .logo {
-  font-size: 24px;
+  font-size: 32px;
 }
 
 .main-nav {
@@ -16,4 +35,38 @@ body {
 .main-nav ul {
   display: flex;
   gap: 20px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-item,
+.nav-item:active,
+.nav-item:visited {
+  color: black;
+}
+
+.logo:active,
+.logo:visited {
+  color: maroon;
+}
+.intro-container {
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about-container {
+  padding: 20px 0;
+}
+
+.text-container {
+  height: 100px;
+}
+.portrait {
+  width: auto;
+  height: 350px;
 }
