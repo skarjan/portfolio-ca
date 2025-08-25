@@ -1,0 +1,19 @@
+body {
+  width: 900px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 20px;
+}
